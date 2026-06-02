@@ -1,0 +1,98 @@
+// Coleção: clientes (5 registros)
+db.clientes.insertMany([
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d001"),
+    nome: "Ana Silva",
+    cpf: "111.111.111-11",
+    rg: "11.111.111-1",
+    data_nascimento: ISODate("1985-04-12"),
+    telefone_celular: "11999999991",
+    email: "ana@email.com",
+    endereco: {
+      logradouro: "Rua A",
+      numero: "10",
+      bairro: "Centro",
+      cidade: "Várzea Paulista",
+      estado: "SP",
+      cep: "13220-000"
+    },
+    ativo: true,
+    data_cadastro: new Date()
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d002"),
+    nome: "Carlos Souza",
+    cpf: "222.222.222-22",
+    rg: "22.222.222-2",
+    data_nascimento: ISODate("1990-08-25"),
+    telefone_celular: "11999999992",
+    email: "carlos@email.com",
+    endereco: {
+      logradouro: "Rua B",
+      numero: "20",
+      bairro: "Vila X",
+      cidade: "Jundiaí",
+      estado: "SP",
+      cep: "13200-000"
+    },
+    ativo: true,
+    data_cadastro: new Date()
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d003"),
+    nome: "Mariana Lima",
+    cpf: "333.333.333-33",
+    rg: "33.333.333-3",
+    data_nascimento: ISODate("1978-11-05"),
+    telefone_celular: "11999999993",
+    email: "mariana@email.com",
+    endereco: {
+      logradouro: "Av C",
+      numero: "300",
+      bairro: "Bairro Y",
+      cidade: "Campinas",
+      estado: "SP",
+      cep: "13000-000"
+    },
+    ativo: true,
+    data_cadastro: new Date()
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d004"),
+    nome: "Roberto Alves",
+    cpf: "444.444.444-44",
+    rg: "44.444.444-4",
+    data_nascimento: ISODate("1995-02-18"),
+    telefone_celular: "11999999994",
+    email: "roberto@email.com",
+    endereco: {
+      logradouro: "Rua D",
+      numero: "40",
+      bairro: "Centro",
+      cidade: "São Paulo",
+      estado: "SP",
+      cep: "01000-000"
+    },
+    ativo: true,
+    data_cadastro: new Date()
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d005"),
+    nome: "Fernanda Costa",
+    cpf: "555.555.555-55",
+    rg: "55.555.555-5",
+    data_nascimento: ISODate("2000-09-30"),
+    telefone_celular: "11999999995",
+    email: "fernanda@email.com",
+    endereco: {
+      logradouro: "Rua E",
+      numero: "50",
+      bairro: "Vila Z",
+      cidade: "Várzea Paulista",
+      estado: "SP",
+      cep: "13220-000"
+    },
+    ativo: true,
+    data_cadastro: new Date()
+  }
+]);
