@@ -1,0 +1,81 @@
+// Coleção: veterinarios (3 registros)
+db.veterinarios.insertMany([
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d101"),
+    nome: "Dr. João Pedro",
+    cpf: "666.666.666-66",
+    rg: "66.666.666-6",
+    crmv: "SP-1234",
+    especialidade: "Clínica Geral",
+    data_nascimento: ISODate("1980-05-15"),
+    telefone_celular: "11988888881",
+    email: "joao.vet@clinica.com",
+    endereco: {
+      logradouro: "Rua V1",
+      numero: "100",
+      bairro: "Centro",
+      cidade: "Jundiaí",
+      estado: "SP",
+      cep: "13200-000"
+    },
+    horarios_disponiveis: [
+      "08:00",
+      "09:00",
+      "10:00"
+    ],
+    ativo: true,
+    data_cadastro: new Date()
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d102"),
+    nome: "Dra. Beatriz Santos",
+    cpf: "777.777.777-77",
+    rg: "77.777.777-7",
+    crmv: "SP-5678",
+    especialidade: "Cirurgia",
+    data_nascimento: ISODate("1985-07-20"),
+    telefone_celular: "11988888882",
+    email: "beatriz.vet@clinica.com",
+    endereco: {
+      logradouro: "Rua V2",
+      numero: "200",
+      bairro: "Vila A",
+      cidade: "São Paulo",
+      estado: "SP",
+      cep: "01000-000"
+    },
+    horarios_disponiveis: [
+      "14:00",
+      "15:00",
+      "16:00"
+    ],
+    ativo: true,
+    data_cadastro: new Date()
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d103"),
+    nome: "Dr. Lucas Mendes",
+    cpf: "888.888.888-88",
+    rg: "88.888.888-8",
+    crmv: "SP-9012",
+    especialidade: "Dermatologia",
+    data_nascimento: ISODate("1992-01-10"),
+    telefone_celular: "11988888883",
+    email: "lucas.vet@clinica.com",
+    endereco: {
+      logradouro: "Rua V3",
+      numero: "300",
+      bairro: "Bairro B",
+      cidade: "Campinas",
+      estado: "SP",
+      cep: "13000-000"
+    },
+    horarios_disponiveis: [
+      "10:00",
+      "11:00",
+      "12:00"
+    ],
+    ativo: true,
+    data_cadastro: new Date()
+  }
+]);
