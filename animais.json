@@ -1,0 +1,179 @@
+// Coleção: animais (8 registros)
+db.animais.insertMany([
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d201"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d001"),
+    nome: "Rex",
+    raca: "Labrador",
+    especie: "Cachorro",
+    data_nascimento: ISODate("2018-05-10"),
+    sexo: "M",
+    peso_kg: 25.5,
+    microchip: "MC1001",
+    caracteristicas: {
+      cor_pelagem: ["Amarelo"],
+      tipo_pelagem: "Curto",
+      castrado: true,
+      porte: "Grande"
+    },
+    alergias: ["Dipirona"],
+    vacinas: [
+      {
+        nome_vacina: "V10",
+        data_aplicacao: ISODate("2025-01-10"),
+        data_vencimento: ISODate("2026-01-10")
+      }
+    ],
+    ativo: true,
+    obito: false
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d202"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d001"),
+    nome: "Mia",
+    raca: "Persa",
+    especie: "Gato",
+    data_nascimento: ISODate("2020-03-15"),
+    sexo: "F",
+    peso_kg: 4.2,
+    microchip: "MC1002",
+    caracteristicas: {
+      cor_pelagem: ["Branco"],
+      tipo_pelagem: "Longo",
+      castrado: true,
+      indoor: true,
+      porte: "Pequeno"
+    },
+    alergias: [],
+    vacinas: [],
+    ativo: true,
+    obito: false
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d203"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d002"),
+    nome: "Thor",
+    raca: "Bulldog",
+    especie: "Cachorro",
+    data_nascimento: ISODate("2021-11-20"),
+    sexo: "M",
+    peso_kg: 18.0,
+    microchip: "MC1003",
+    caracteristicas: {
+      cor_pelagem: ["Marrom", "Branco"],
+      castrado: false,
+      porte: "Médio"
+    },
+    alergias: ["Frango"],
+    vacinas: [
+      {
+        nome_vacina: "Antirrábica",
+        data_aplicacao: ISODate("2025-02-15"),
+        data_vencimento: ISODate("2026-02-15")
+      }
+    ],
+    ativo: true,
+    obito: false
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d204"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d003"),
+    nome: "Luna",
+    raca: "SRD",
+    especie: "Gato",
+    data_nascimento: ISODate("2019-08-05"),
+    sexo: "F",
+    peso_kg: 3.5,
+    microchip: "MC1004",
+    caracteristicas: {
+      cor_pelagem: ["Preto"],
+      castrado: true,
+      porte: "Pequeno"
+    },
+    alergias: [],
+    vacinas: [],
+    ativo: true,
+    obito: false
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d205"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d004"),
+    nome: "Piu",
+    raca: "Calopsita",
+    especie: "Ave",
+    data_nascimento: ISODate("2022-01-10"),
+    sexo: "M",
+    peso_kg: 0.1,
+    microchip: "MC1005",
+    caracteristicas: {
+      cor_plumagem: ["Cinza", "Amarelo"],
+      tipo_plumagem: "Liso",
+      porte: "Pequeno"
+    },
+    alergias: [],
+    vacinas: [],
+    ativo: true,
+    obito: false
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d206"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d004"),
+    nome: "Bob",
+    raca: "Poodle",
+    especie: "Cachorro",
+    data_nascimento: ISODate("2015-06-12"),
+    sexo: "M",
+    peso_kg: 6.0,
+    microchip: "MC1006",
+    caracteristicas: {
+      cor_pelagem: ["Branco"],
+      castrado: true,
+      porte: "Pequeno"
+    },
+    doencas_cronicas: ["Sopro Cardíaco"],
+    alergias: [],
+    vacinas: [],
+    ativo: true,
+    obito: false
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d207"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d005"),
+    nome: "Mel",
+    raca: "Golden Retriever",
+    especie: "Cachorro",
+    data_nascimento: ISODate("2023-04-01"),
+    sexo: "F",
+    peso_kg: 22.0,
+    microchip: "MC1007",
+    caracteristicas: {
+      cor_pelagem: ["Dourado"],
+      castrado: false,
+      porte: "Grande"
+    },
+    alergias: [],
+    vacinas: [],
+    ativo: true,
+    obito: false
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d208"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d005"),
+    nome: "Nina",
+    raca: "Siames",
+    especie: "Gato",
+    data_nascimento: ISODate("2024-02-28"),
+    sexo: "F",
+    peso_kg: 2.8,
+    microchip: "MC1008",
+    caracteristicas: {
+      cor_pelagem: ["Creme", "Marrom"],
+      castrado: false,
+      porte: "Pequeno"
+    },
+    alergias: [],
+    vacinas: [],
+    ativo: true,
+    obito: false
+  }
+]);
