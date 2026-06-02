@@ -1,0 +1,188 @@
+// Coleção: atendimentos (10 registros)
+db.atendimentos.insertMany([
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d301"),
+    id_animal: ObjectId("60d5ec49f1b2c8a1b2c3d201"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d001"),
+    id_veterinario: ObjectId("60d5ec49f1b2c8a1b2c3d101"),
+    data_atendimento: ISODate("2026-05-01"),
+    horario: "09:00",
+    tipo: "Consulta",
+    queixa: "Coceira",
+    diagnostico: "Dermatite",
+    medicamentos: [
+      {
+        nome: "Apoquel",
+        dosagem: "16mg",
+        frequencia: "12/12h",
+        duracao_dias: 14,
+        quantidade: 28
+      }
+    ],
+    valor: 150.00,
+    tem_retorno: true,
+    data_retorno: ISODate("2026-05-15")
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d302"),
+    id_animal: ObjectId("60d5ec49f1b2c8a1b2c3d202"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d001"),
+    id_veterinario: ObjectId("60d5ec49f1b2c8a1b2c3d101"),
+    data_atendimento: ISODate("2026-05-02"),
+    horario: "10:00",
+    tipo: "Vacina",
+    queixa: "Rotina",
+    diagnostico: "Saudável",
+    medicamentos: [],
+    valor: 80.00,
+    tem_retorno: false
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d303"),
+    id_animal: ObjectId("60d5ec49f1b2c8a1b2c3d203"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d002"),
+    id_veterinario: ObjectId("60d5ec49f1b2c8a1b2c3d102"),
+    data_atendimento: ISODate("2026-05-10"),
+    horario: "14:00",
+    tipo: "Cirurgia",
+    queixa: "Castração",
+    diagnostico: "Castração Eletiva",
+    medicamentos: [
+      {
+        nome: "Meloxicam",
+        dosagem: "2mg",
+        frequencia: "24/24h",
+        duracao_dias: 5,
+        quantidade: 5
+      }
+    ],
+    valor: 600.00,
+    tem_retorno: true,
+    data_retorno: ISODate("2026-05-20")
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d304"),
+    id_animal: ObjectId("60d5ec49f1b2c8a1b2c3d204"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d003"),
+    id_veterinario: ObjectId("60d5ec49f1b2c8a1b2c3d101"),
+    data_atendimento: ISODate("2026-05-12"),
+    horario: "08:00",
+    tipo: "Consulta",
+    queixa: "Vômito",
+    diagnostico: "Gastrite",
+    medicamentos: [
+      {
+        nome: "Ondansetrona",
+        dosagem: "4mg",
+        frequencia: "12/12h",
+        duracao_dias: 3,
+        quantidade: 6
+      }
+    ],
+    valor: 150.00,
+    tem_retorno: false
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d305"),
+    id_animal: ObjectId("60d5ec49f1b2c8a1b2c3d206"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d004"),
+    id_veterinario: ObjectId("60d5ec49f1b2c8a1b2c3d101"),
+    data_atendimento: ISODate("2026-05-15"),
+    horario: "09:30",
+    tipo: "Retorno",
+    queixa: "Acompanhamento Cardíaco",
+    diagnostico: "Estável",
+    medicamentos: [],
+    valor: 0.00,
+    tem_retorno: true,
+    data_retorno: ISODate("2026-11-15")
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d306"),
+    id_animal: ObjectId("60d5ec49f1b2c8a1b2c3d207"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d005"),
+    id_veterinario: ObjectId("60d5ec49f1b2c8a1b2c3d103"),
+    data_atendimento: ISODate("2026-05-18"),
+    horario: "10:00",
+    tipo: "Consulta",
+    queixa: "Queda de pelo",
+    diagnostico: "Fungo",
+    medicamentos: [
+      {
+        nome: "Itraconazol",
+        dosagem: "50mg",
+        frequencia: "24/24h",
+        duracao_dias: 21,
+        quantidade: 21
+      }
+    ],
+    valor: 180.00,
+    tem_retorno: true,
+    data_retorno: ISODate("2026-06-08")
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d307"),
+    id_animal: ObjectId("60d5ec49f1b2c8a1b2c3d201"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d001"),
+    id_veterinario: ObjectId("60d5ec49f1b2c8a1b2c3d103"),
+    data_atendimento: ISODate("2026-05-15"),
+    horario: "11:00",
+    tipo: "Retorno",
+    queixa: "Revisão Dermatite",
+    diagnostico: "Curado",
+    medicamentos: [],
+    valor: 0.00,
+    tem_retorno: false
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d308"),
+    id_animal: ObjectId("60d5ec49f1b2c8a1b2c3d205"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d004"),
+    id_veterinario: ObjectId("60d5ec49f1b2c8a1b2c3d101"),
+    data_atendimento: ISODate("2026-05-20"),
+    horario: "08:30",
+    tipo: "Consulta",
+    queixa: "Apatia",
+    diagnostico: "Deficiência Nutricional",
+    medicamentos: [
+      {
+        nome: "Glicopan",
+        dosagem: "1 gota",
+        frequencia: "12/12h",
+        duracao_dias: 15,
+        quantidade: 1
+      }
+    ],
+    valor: 120.00,
+    tem_retorno: true,
+    data_retorno: ISODate("2026-06-05")
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d309"),
+    id_animal: ObjectId("60d5ec49f1b2c8a1b2c3d208"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d005"),
+    id_veterinario: ObjectId("60d5ec49f1b2c8a1b2c3d101"),
+    data_atendimento: ISODate("2026-05-25"),
+    horario: "09:00",
+    tipo: "Vacina",
+    queixa: "Rotina",
+    diagnostico: "Saudável",
+    medicamentos: [],
+    valor: 110.00,
+    tem_retorno: false
+  },
+  {
+    _id: ObjectId("60d5ec49f1b2c8a1b2c3d310"),
+    id_animal: ObjectId("60d5ec49f1b2c8a1b2c3d203"),
+    id_cliente: ObjectId("60d5ec49f1b2c8a1b2c3d002"),
+    id_veterinario: ObjectId("60d5ec49f1b2c8a1b2c3d102"),
+    data_atendimento: ISODate("2026-05-20"),
+    horario: "14:30",
+    tipo: "Retorno",
+    queixa: "Retirada de pontos",
+    diagnostico: "Cicatrização Completa",
+    medicamentos: [],
+    valor: 0.00,
+    tem_retorno: false
+  }
+]);
